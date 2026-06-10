@@ -1063,5 +1063,3 @@ Actualizaciones futuras:
 ./flash_can_power.py App_Principal.bin
 ```
 
-#   B o o t l o a d e r _ C A N  
- 
