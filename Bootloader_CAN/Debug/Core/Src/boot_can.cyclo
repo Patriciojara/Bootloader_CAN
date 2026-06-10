@@ -1,0 +1,6 @@
+../Core/Src/boot_can.c:15:17:rd_u32_le	1
+../Core/Src/boot_can.c:23:17:rd_u16_le	1
+../Core/Src/boot_can.c:28:17:fdcan_dlc_to_len	17
+../Core/Src/boot_can.c:52:13:send_resp	1
+../Core/Src/boot_can.c:79:6:boot_can_start	4
+../Core/Src/boot_can.c:112:9:boot_can_process_once	25

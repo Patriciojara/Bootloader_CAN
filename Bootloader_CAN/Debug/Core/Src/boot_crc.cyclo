@@ -1,0 +1,2 @@
+../Core/Src/boot_crc.c:3:17:crc32_update	3
+../Core/Src/boot_crc.c:18:10:boot_crc32_memory	2

@@ -1,0 +1,3 @@
+../Core/Src/boot_jump.c:10:16:is_valid_ram_address	16	static
+../Core/Src/boot_jump.c:20:9:boot_is_valid_app	32	static
+../Core/Src/boot_jump.c:48:6:boot_jump_to_app	32	static,ignoring_inline_asm
